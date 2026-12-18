@@ -1,28 +1,34 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jinzjoseph"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=jinzjoseph&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=jinzjoseph&mode=dark&v=2026-11-11" width="100%" alt="JINS JOSEPH's repositories as a metro map, one line per language" />
-</picture></a>
+<p>
+  <a href="https://jinzjoseph.github.io/portfolio/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=jinzjoseph&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106639889%3Fu%3D15239324f5250e3470e25aff46e8acb48578523d%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=jinzjoseph&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106639889%3Fu%3D15239324f5250e3470e25aff46e8acb48578523d%26v%3D4&amp;mode=light" alt="jinzjoseph — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+<p>
+  <a href="https://jinzjoseph.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="jinzjoseph.github.io/portfolio" height="32"></picture></a>
+  <a href="https://github.com/jinzjoseph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@jinzjoseph" height="32"></picture></a>
+  <a href="https://github.com/JinzJoseph/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=portfolio&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=portfolio&amp;mode=light" alt="portfolio" height="32"></picture></a>
+  <a href="https://github.com/jinzjoseph?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=jinzjoseph&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=jinzjoseph&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=jinzjoseph&mode=dark&v=2026-11-11" width="100%" alt="About JINS JOSEPH: Open-source maintainer" />
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=jinzjoseph&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=jinzjoseph&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-<a href="https://github.com/JinzJoseph/portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=0&r=portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=0&r=portfolio&mode=dark&v=2026-11-11" width="49%" alt="portfolio: " /></picture></a> <a href="https://github.com/JinzJoseph/Internet-Research-AI-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=1&r=Internet-Research-AI-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=1&r=Internet-Research-AI-&mode=dark&v=2026-11-11" width="49%" alt="Internet-Research-AI-: An Internet Research AI is an application that automatically researches a topic on the internet, collects information from multiple sources, verifies it, and generates a structured report. using crew ai framework" /></picture></a>
-<a href="https://github.com/JinzJoseph/mern-ecommerce"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=2&r=mern-ecommerce&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=2&r=mern-ecommerce&mode=dark&v=2026-11-11" width="49%" alt="mern-ecommerce: Ecommerce application" /></picture></a> <a href="https://github.com/JinzJoseph/Ecomzer-shopify-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=3&r=Ecomzer-shopify-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=jinzjoseph&i=3&r=Ecomzer-shopify-project&mode=dark&v=2026-11-11" width="49%" alt="Ecomzer-shopify-project: A  small react ecommerce project by using tailwind css,react,redux and firebase ." /></picture></a>
+<p>
+  <a href="https://github.com/JinzJoseph/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=0&amp;r=portfolio&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=0&amp;r=portfolio&amp;mode=light" alt="portfolio" width="49%"></picture></a>&nbsp;<a href="https://github.com/JinzJoseph/Internet-Research-AI-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=1&amp;r=Internet-Research-AI-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=1&amp;r=Internet-Research-AI-&amp;mode=light" alt="Internet-Research-AI-" width="49%"></picture></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=jinzjoseph&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=jinzjoseph&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, HTML, CSS, SCSS, Python, Jupyter Notebook" />
-</picture>
+<p>
+  <a href="https://github.com/JinzJoseph/mern-ecommerce"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=2&amp;r=mern-ecommerce&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=2&amp;r=mern-ecommerce&amp;mode=light" alt="mern-ecommerce" width="49%"></picture></a>&nbsp;<a href="https://github.com/JinzJoseph/Ecomzer-shopify-project"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=3&amp;r=Ecomzer-shopify-project&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=jinzjoseph&amp;skin=blueprint-cad&amp;i=3&amp;r=Ecomzer-shopify-project&amp;mode=light" alt="Ecomzer-shopify-project" width="49%"></picture></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=jinzjoseph&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=jinzjoseph&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=jinzjoseph&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=jinzjoseph&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-<a href="https://github.com/jinzjoseph">GitHub</a> · <a href="https://jinzjoseph.github.io/portfolio/">Website</a>
+<p>
+  <a href="https://github.com/jinzjoseph"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=jinzjoseph&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=jinzjoseph&amp;skin=blueprint-cad&amp;mode=light" alt="jinzjoseph's contribution space shooter" width="100%"></picture></a>
+</p>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jinzjoseph">GitSkins</a></sub>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
